@@ -1,0 +1,8 @@
+{
+  "name": "booster-club-tcg-serveur",
+  "version": "1.0.0",
+  "description": "Serveur relais multijoueur pour Booster Club TCG",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
